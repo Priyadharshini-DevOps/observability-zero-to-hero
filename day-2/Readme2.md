@@ -17,6 +17,10 @@ aws eks create-access-entry \
   --policy-arn arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy \
   --access-scope type=cluster
 
+Verify access entry
+aws eks list-access-entries \
+  --cluster-name observability
+
   Configure kubectl Access
   Update kubeconfig
   aws eks update-kubeconfig \
